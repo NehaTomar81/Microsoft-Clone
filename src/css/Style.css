@@ -1,0 +1,218 @@
+/* ============Navbar section start=================== */
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+.nt {
+    margin-left: 60px;
+    margin-top: 18px;
+
+}
+
+.nts {
+    margin-right: 40px;
+}
+
+.impact {
+    max-width: 1400px;
+    position: relative;
+    margin-bottom: 12vh;
+}
+
+.neha {
+    height: 60px;
+    color: white;
+    cursor: pointer;
+    /* font-family: "Poppins", serif; */
+    font-weight: bold;
+    background-color: rgb(201, 79, 195);
+}
+
+.text_center:hover {
+    border-bottom: 3px solid white;
+
+}
+
+.tomar {
+    font-size: 14px;
+}
+
+.tomar:hover {
+    border-bottom: 2px solid black;
+}
+
+/* ============Header section start============= */
+
+.banner-card img {
+    max-width: 100%;
+    height: auto;
+    /* height: 100%;
+    width: 100%; */
+}
+
+.banner-card {
+    position: relative;
+}
+
+.banner-text {
+    position: absolute;
+    top: 40%;
+    align-items: center;
+    justify-content: center;
+}
+
+.submit {
+
+    font-weight: bold;
+    text-decoration: none;
+    padding: 2px 6px;
+    background-color: rgb(11, 72, 240);
+    color: white;
+    margin-right: 80vh;
+}
+
+.button {
+    font-weight: bold;
+    margin-right: 92vh;
+
+    color: #fff;
+    text-decoration: none;
+    /* padding: 2px 2px; */
+    background-color: rgb(201, 79, 195);
+}
+
+.name {
+    background: linear-gradient(to bottom right, #d5d7f7, #f8f8fc);
+
+}
+
+.image-container img {
+    height: 60vh;
+    width: 90vh;
+
+}
+
+/* ===============Icon section start==================== */
+.contents {
+    padding-top: 30px;
+    justify-content: space-between;
+}
+
+.Xbox {
+    font-weight: 600;
+    color: rgba(2, 2, 214, 0.885);
+}
+
+/* ============Card section start========= */
+.n {
+    float: left;
+    margin-top: 12%;
+}
+
+.pro {
+    float: left;
+    margin-top: 38%;
+}
+
+.laptop {
+    /* margin-top: 50px;    */
+}
+
+
+
+.naina {
+    float: left;
+    background-color: rgb(218, 27, 218);
+    /* margin: 10px; */
+    padding: 2px 13px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    margin-bottom: 10%;
+}
+
+.krishna {
+    float: left;
+    margin-top: 20%;
+    margin-left: 8px;
+}
+
+.text {
+    margin-top: 46%;
+    float: left;
+    margin-left: 8px;
+}
+
+.height {
+    height: 350px;
+}
+
+/* ============image section start========== */
+.pass {
+    float: left;
+}
+
+/* ===============business section start======= */
+
+.code {
+    height: 300px;
+}
+
+.kt {
+    margin-top: 58px;
+    margin-right: 170px;
+}
+
+.at {
+    margin-top: 10px;
+    margin-right: 170px;
+}
+
+.rt {
+    margin-top: 80px;
+    margin-right: 100px;
+}
+
+.pt {
+    margin-top: 30px;
+    margin-right: 100px;
+}
+
+
+
+/* =========Header2 section start============ */
+
+
+/* ==============Microsoft section start=========== */
+
+
+
+
+
+
+/* ================Footer section start===================== */
+
+
+.how {
+    font-size: 10px;
+
+}
+
+.hows {
+    font-size: 16px;
+
+}
+
+li>a {
+    color: rgb(130, 131, 131);
+    font-size: larger;
+    margin-top: 10px;
+
+}
+
+li>a:hover {
+    color: #000;
+    border-bottom: 1px solid black;
+}
+
+li {
+    margin-top: 10px;
+}

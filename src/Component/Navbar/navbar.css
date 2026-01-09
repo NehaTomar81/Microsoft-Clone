@@ -1,0 +1,14 @@
+#navbar{
+    #myDIV{
+        display: none;
+        position: absolute;
+        top: 10vh;
+        right: 5vw;
+        background-color: rgba(0, 0, 0, 0.185);
+        height: 70vh;
+        width: 80vw;
+    }
+    /* .showDropdownMenu{
+        display: block
+    } */
+}

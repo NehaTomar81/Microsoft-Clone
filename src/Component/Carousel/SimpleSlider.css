@@ -1,0 +1,39 @@
+.carouselItem {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.491);
+
+    .carouselLeft {
+        position: absolute;
+        top: 10vh;
+        left: 5vw;
+        display: flex;
+        flex-direction: column;
+        text-align: start;
+        height: 35vh;
+        width: 40vw;
+
+        .newTagButton {
+            width: 50px;
+            padding: 6px 8px;
+            background-color: #ebb138;
+            color: black;
+        }
+
+        .shop-button{
+            background-color: #2968d9;
+            color: white;
+            width: 150px;
+            padding: 5px 8px;
+        }
+    }
+
+    .carouselImage {
+        height: 60vh;
+        width: 100vw;
+    }
+}
